@@ -8,7 +8,7 @@
 
 * [Infinite Stairs](http://jomo.tv/#,,,,1,,,2,,,3,,,4,,,5,,,6,,,7,,,7,-1,1,7,-1,2,7,-1,3,7,-1,4,7,-1,5,7,-1,6,7,-1,6,6,-1,6,5,-1,6,4,-1,6,3,-1,6,2,-1,6,1,-1,6,,-1,6,-1,-1,6,-2,-1,6,-2,-2,5,-2,-2,4,-2,-2,3,-2,-2,2,-2,-2)
   
-  > ![Infinite Stairs](https://i.imgur.com/sPrVo8m.png)
+  > ![Infinite Stairs](https://i.imgur.com/KVRABCD.png)
 ----
 
 - [***Add something to this list!***](Home/_edit)
